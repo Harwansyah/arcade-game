@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOVA SALVAGE — a neon arcade game</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: #05060f; overflow: hidden; }
+  #stage { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; }
+  canvas { display: block; background: #05060f; }
+  #selftest { position: fixed; left: 8px; bottom: 6px; color: #7df9ff; font: 12px monospace;
+    white-space: pre; pointer-events: none; z-index: 5; }
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="game" width="1280" height="720"></canvas></div>
+<div id="selftest"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
